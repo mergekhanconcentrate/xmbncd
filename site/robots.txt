@@ -1,0 +1,5 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+User-agent: *
+Allow: /
+
+Sitemap: https://heykav.github.io/microprice-rust/sitemap.xml

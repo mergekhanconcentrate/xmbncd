@@ -1,0 +1,20 @@
+[package]
+name = "microprice-eval"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+authors.workspace = true
+description = "Chronological out-of-sample evaluation for MicroPrice-Rust: split, error metrics, and paired baseline comparison with bootstrap intervals."
+
+[dependencies]
+microprice-core.workspace = true
+microprice-calibration.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+microprice-data.workspace = true

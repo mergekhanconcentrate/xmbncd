@@ -1,0 +1,24 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+[package]
+name = "microprice-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme.workspace = true
+keywords.workspace = true
+categories.workspace = true
+authors.workspace = true
+description = "Core types for MicroPrice-Rust: integer-tick prices, quantities, validated top-of-book, queue imbalance, and state discretization."
+
+[dependencies]
+thiserror.workspace = true
+
+[dev-dependencies]
+proptest.workspace = true
+criterion.workspace = true
+
+[[bench]]
+name = "state_encoding"
+harness = false
