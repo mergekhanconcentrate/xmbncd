@@ -32,4 +32,4 @@ crate-type = ["cdylib", "rlib"]
 microprice-core = { path = "../microprice-core" }
 microprice-calibration = { path = "../microprice-calibration" }
 microprice-data = { path = "../microprice-data" }
-pyo3 = { version = "0.29", features = ["extension-module"] }
+pyo3 = { version = "0.30", features = ["extension-module"] }
